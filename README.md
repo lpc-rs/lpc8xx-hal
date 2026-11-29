@@ -17,11 +17,7 @@ This crate is an implementation of [embedded-hal]. Please consider if you can ma
 
 ## Status
 
-LPC82x HAL is still under heavy development. It is lacking APIs for many peripherals, and the APIs that already exist are mostly incomplete.
-
-**Do you need a feature that is currently missing? Please [open an issue]!**
-
-The existing APIs are expected to evolve significantly in the future. API stability is *not* guaranteed, which means future versions might not be compatible with code using the current version.
+**This repository is no longer maintained.**
 
 
 ## Usage
@@ -78,9 +74,6 @@ See [LICENSE] for full details.
 
 [Zero Clause BSD License]: https://opensource.org/licenses/FPL-1.0.0
 [LICENSE]: https://github.com/lpc-rs/lpc8xx-hal/blob/master/LICENSE
-
-
-**Supported by [Braun Embedded](https://braun-embedded.com/)**
 
 
 [open an issue]: https://github.com/lpc-rs/lpc8xx-hal/issues/new
